@@ -1,3 +1,11 @@
+// Problem: Two Sum (LeetCode #1)
+// Difficulty: Easy
+// Approach: Brute Force
+// Time Complexity: O(n²)
+// Space Complexity: O(1)
+
+// Given an array and a target, find two numbers
+// whose sum equals the target and return their indices
 #include <stdlib.h>
 
 typedef struct {
